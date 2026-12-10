@@ -77,8 +77,9 @@ An AI-based project designed to recommend suitable crops using agricultural and 
 
 ## Connect With Me
 
-- LinkedIn: [LinkedIn Profile](www.linkedin.com/in/aasha-vadderapu-398286317)
-- GitHub: [Aasha20](https://github.com/Aasha20)
+
+- **LinkedIn:** [Aasha Vadderapu](https://www.linkedin.com/in/aasha-vadderapu-398286317)
+- **GitHub:** [Aasha20](https://github.com/Aasha20)
 
 ---
 
