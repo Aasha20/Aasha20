@@ -17,7 +17,6 @@ Passionate about building practical software solutions, exploring emerging techn
 **Programming Languages**
 - Python
 - Java
-- JavaScript
 - SQL
 
 **Frontend Development**
@@ -29,20 +28,15 @@ Passionate about building practical software solutions, exploring emerging techn
 **Backend Development**
 - Node.js
 - Express.js
-- Java
-- REST APIs
 
 **Databases**
 - MongoDB
 - MySQL
-- PostgreSQL
 
 **Tools**
 - Git
 - GitHub
 - VS Code
-- Linux
-- Postman
 
 **Core Concepts**
 - Object-Oriented Programming
@@ -71,7 +65,6 @@ An AI-based project designed to recommend suitable crops using agricultural and 
 
 - Java Full Stack Development – ExcelR
 - Cisco Networking Academy Courses
-- Microsoft Technology Learning
 - ServiceNow Learning
 - NPTEL Courses
 
