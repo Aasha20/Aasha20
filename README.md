@@ -45,7 +45,7 @@ A full-stack web application designed to help tourists access travel information
 
 **Tech Stack:** MongoDB, Express.js, React.js, Node.js
 
-🔗 [GitHub Repository]([https://github.com/Aasha20/Final_Project])
+🔗 [GitHub Repository](https://github.com/Aasha20/Final_Project)
 
 ### 2. Brain Stroke Prediction
 A machine learning project focused on predicting brain stroke risk using patient health attributes such as age, gender, hypertension, heart disease, glucose level, and BMI.
