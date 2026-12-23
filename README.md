@@ -72,9 +72,9 @@ A responsive clothing catalog website featuring product collections and category
 
 ## 📜 Certifications
 
-- [Full Stack Developer Certification - ExcelR](November 2026)([certficate](https://drive.google.com/file/d/1HvDpZ99Ir5WnXq1ACoEp6HuZT2A-AtX_/view?usp=sharing))
+- Full Stack Developer Certification - ExcelR (November 2026)  ([certficate](https://drive.google.com/file/d/1HvDpZ99Ir5WnXq1ACoEp6HuZT2A-AtX_/view?usp=sharing))
 
-- [Full Stack Developer Internship - AiVariant](August 2026 - November 2026)([certificate](https://drive.google.com/file/d/19yeOInUcQ0ycIbLkbUQlEJWLXsGFF0f9/view?usp=sharing))
+- Full Stack Developer Internship - AiVariant (August 2026 - November 2026)  ([certificate](https://drive.google.com/file/d/19yeOInUcQ0ycIbLkbUQlEJWLXsGFF0f9/view?usp=sharing))
 
 ---
 
