@@ -6,7 +6,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aasha-vadderapu-398286317)
 <!-- [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-orange?style=for-the-badge&logo=googlechrome)](YOUR_PORTFOLIO_URL) -->
-[![GitHub](https://img.shields.io/badge/GitHub-Aasha20-black?style=for-the-badge&logo=github)]([https://github.com/Aasha20](https://github.com/Aasha20))
+[![GitHub](https://img.shields.io/badge/GitHub-Aasha20-black?style=for-the-badge&logo=github)]([https://github.com/Aasha20)
 
 ---
 
@@ -45,7 +45,7 @@ A full-stack web application designed to help tourists access travel information
 
 **Tech Stack:** MongoDB, Express.js, React.js, Node.js
 
-🔗 [GitHub Repository]([https://github.com/Aasha20/Final_Project](https://github.com/Aasha20/Final_Project))
+🔗 [GitHub Repository]([https://github.com/Aasha20/Final_Project])
 
 ### 2. Brain Stroke Prediction
 A machine learning project focused on predicting brain stroke risk using patient health attributes such as age, gender, hypertension, heart disease, glucose level, and BMI.
@@ -66,7 +66,7 @@ A responsive clothing catalog website featuring product collections and category
 
 **Tech Stack:** HTML, CSS
 
-🔗 [GitHub Repository]([https://github.com/Aasha20/Online-Cloth-Store](https://github.com/Aasha20/Online-Cloth-Store))
+🔗 [GitHub Repository](https://github.com/Aasha20/Online-Cloth-Store))
 
 ---
 
