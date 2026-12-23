@@ -72,11 +72,9 @@ A responsive clothing catalog website featuring product collections and category
 
 ## 📜 Certifications
 
-- Full Stack Developer Certification - ExcelR (November 2026)
-- Full Stack Developer Internship - AiVariant (August 2026 to November 2026)
-- Google Cloud Generative AI Specialization - 24 Skill Badges
-- NPTEL Certification - Management Information System and Leadership
-- Cisco Networking Academy Certifications
+- [Full Stack Developer Certification - ExcelR]([EXCELR_CERTIFICATE_URL](https://drive.google.com/file/d/1HvDpZ99Ir5WnXq1ACoEp6HuZT2A-AtX_/view?usp=sharing)) (November 2026)
+
+- [Full Stack Developer Internship - AiVariant]([AIVARIANT_CERTIFICATE_URL](https://drive.google.com/file/d/19yeOInUcQ0ycIbLkbUQlEJWLXsGFF0f9/view?usp=sharing)) (August 2026 - November 2026)
 
 ---
 
